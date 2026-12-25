@@ -1,18 +1,35 @@
 /* Base resets */
 @layer base {
-  *, ::before, ::after {
+  *,
+  ::before,
+  ::after {
     box-sizing: border-box;
   }
 
-  body, h1, h2, h3, h4, h5, h6, p, ul, ol, dl, dd, figure, blockquote {
+  body,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  ul,
+  ol,
+  dl,
+  dd,
+  figure,
+  blockquote {
     margin: 0;
     padding: 0;
   }
 }
 
 body {
-  /* Kevin Sans（英数手绘）+ 霞鹜文楷 Screen（中文楷体） */
-  font-family: 'Kevin Sans Hand', 'LXGW WenKai Screen', 'Kaiti SC', 'STKaiti', 'KaiTi', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  /* 系统字体栈（中英清晰易读） */
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
   background-color: var(--bg-app);
   color: var(--text-primary);
   overflow: hidden;
@@ -20,7 +37,10 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-button, input, select, textarea {
+button,
+input,
+select,
+textarea {
   font-family: inherit;
 }
 
@@ -37,7 +57,7 @@ button, input, select, textarea {
   width: 100vw;
 }
 
-/* 通用按钮系统 (Button Design System - 水墨雅致微动效) */
+/* 通用按钮系统 (Button Design System - 极简微动效) */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -106,7 +126,6 @@ button, input, select, textarea {
   font-size: 14px;
   border-radius: var(--radius-md);
 }
-
 
 /* 统一键盘焦点环（Linear accent violet，仅键盘导航时可见） */
 :focus-visible {

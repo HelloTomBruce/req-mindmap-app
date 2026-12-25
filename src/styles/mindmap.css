@@ -83,13 +83,13 @@
   gap: 48px; /* 节点层级间距 */
 }
 
-/* 节点卡片 Horizontal Node Card - 采用手绘质感纸张卡片 */
+/* 节点卡片 Horizontal Node Card - 简洁卡片 */
 .mindmap-node-card {
   position: relative;
-  background-color: var(--ll-paper, #fbf9f4);
-  color: var(--ll-ink, #2a2420);
-  border: 1.5px solid rgba(var(--ll-ink-rgb, 42, 36, 32), 0.22);
-  border-radius: var(--ll-sheet-radius, 8px);
+  background-color: var(--ll-paper, #ffffff);
+  color: var(--ll-ink, #18181b);
+  border: 1px solid rgba(var(--ll-ink-rgb, 24, 24, 27), 0.14);
+  border-radius: var(--radius-lg, 8px);
   padding: 10px 14px;
   min-width: 180px;
   max-width: 260px;
@@ -97,26 +97,31 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-  box-shadow: 0 2px 5px rgba(var(--ll-ink-rgb, 42, 36, 32), 0.06), 0 1px 2px rgba(var(--ll-ink-rgb, 42, 36, 32), 0.04);
-  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+  box-shadow: 0 1px 2px rgba(var(--ll-ink-rgb, 24, 24, 27), 0.05);
+  transition:
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast),
+    border-color var(--transition-fast);
 }
 
 .mindmap-node-card:hover {
-  border-color: rgba(var(--ll-ink-rgb, 42, 36, 32), 0.48);
+  border-color: rgba(var(--ll-ink-rgb, 24, 24, 27), 0.3);
   transform: translateY(-1px);
-  box-shadow: 0 4px 10px rgba(var(--ll-ink-rgb, 42, 36, 32), 0.1);
+  box-shadow: 0 4px 10px rgba(var(--ll-ink-rgb, 24, 24, 27), 0.08);
 }
 
 .mindmap-node-card.selected {
-  border: 2px solid var(--ll-ink, #2a2420);
-  box-shadow: 0 4px 12px rgba(var(--ll-ink-rgb, 42, 36, 32), 0.18);
+  border: 1.5px solid var(--ll-ink-you, #2563eb);
+  box-shadow:
+    0 0 0 2px color-mix(in srgb, var(--ll-ink-you, #2563eb) 18%, transparent),
+    0 4px 12px rgba(var(--ll-ink-rgb, 24, 24, 27), 0.1);
 }
 
 .mindmap-node-card.root-node {
-  border-width: 2px;
-  border-color: var(--ll-ink, #2a2420);
-  background-color: var(--ll-paper-card-bg, #fffdfa);
-  box-shadow: 0 3px 8px rgba(var(--ll-ink-rgb, 42, 36, 32), 0.12);
+  border-width: 1.5px;
+  border-color: rgba(var(--ll-ink-rgb, 24, 24, 27), 0.32);
+  background-color: var(--ll-paper-card-bg, #ffffff);
+  box-shadow: 0 2px 6px rgba(var(--ll-ink-rgb, 24, 24, 27), 0.08);
 }
 
 .node-main-row {
@@ -413,4 +418,3 @@
     stroke-dashoffset: 0;
   }
 }
-

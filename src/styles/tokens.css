@@ -1,60 +1,62 @@
-/* ==================== 设计 token（Looseleaf 纸墨手绘风格 Design Tokens） ==================== */
+/* ==================== 设计 token（现代极简工具风 Design Tokens） ==================== */
 :root {
-  /* 暖意纸张底色与表面（Looseleaf paper & ink） */
-  --bg-app: #f5f2ea;                /* 页面纸质暖底 */
-  --bg-surface: #fcfbf8;            /* 便签卡片表面 */
+  /* 中性灰白底与表面（Clean neutral） */
+  --bg-app: #f4f4f5; /* 应用中性灰底 */
+  --bg-surface: #ffffff; /* 卡片/面板表面 */
   --bg-surface-elevated: #ffffff;
-  --bg-subtle: #ede7da;             /* 浅纸阴影/hover 底 */
-  --bg-subtle-hover: #e3dcce;
+  --bg-subtle: #f4f4f5; /* 浅灰 hover 底 */
+  --bg-subtle-hover: #e4e4e7;
 
-  --border-default: #dcd4c5;        /* 铅笔微描边 */
-  --border-strong: #2a2420;         /* 墨水实线描边 */
-  --border-focus: #2c4f9e;          /* 钢笔蓝焦点环 */
+  --border-default: #e4e4e7; /* 常规描边 */
+  --border-strong: #d4d4d8; /* 强调描边 */
+  --border-focus: #2563eb; /* 品牌蓝焦点环 */
 
-  --text-primary: #2a2420;          /* 温暖墨水近黑 */
-  --text-secondary: #4a423b;        /* 柔墨次级文本 */
-  --text-muted: #8e887f;            /* 铅笔字迹/浅字 */
-  --text-on-primary: #fcfbf8;
+  --text-primary: #18181b; /* 近黑主文字 */
+  --text-secondary: #3f3f46; /* 次级文本 */
+  --text-muted: #a1a1aa; /* 弱化文本 */
+  --text-on-primary: #fafafa;
 
-  /* 墨水品牌强调阶梯 */
-  --primary-50: #f7f4ed;
-  --primary-100: #eae4d7;
-  --primary-200: #dcd4c5;
-  --primary-400: #544b44;
-  --primary-500: #2a2420;           /* brand ink */
-  --primary-600: #1a1614;
+  /* 品牌强调阶梯（近黑主操作） */
+  --primary-50: #f4f4f5;
+  --primary-100: #e4e4e7;
+  --primary-200: #d4d4d8;
+  --primary-400: #3f3f46;
+  --primary-500: #18181b; /* brand ink */
+  --primary-600: #000000;
   --primary-700: #000000;
 
-  /* 手绘状态色（Looseleaf 墨水/马克笔） */
-  --success-bg: #edf8ef;
-  --success-text: #3b7a4b;
-  --warning-bg: #fff8e8;
-  --warning-text: #a87f0c;
-  --danger-bg: #fdf2f0;
-  --danger-text: #c2412d;
+  /* 状态色（标准语义色） */
+  --success-bg: #f0fdf4;
+  --success-text: #15803d;
+  --warning-bg: #fffbeb;
+  --warning-text: #b45309;
+  --danger-bg: #fef2f2;
+  --danger-text: #dc2626;
 
   /* 首页卡片半透表面 */
-  --manager-card-bg: rgba(252, 251, 248, 0.94);
-  --manager-card-border: rgba(220, 212, 197, 0.9);
+  --manager-card-bg: rgba(255, 255, 255, 0.94);
+  --manager-card-border: rgba(228, 228, 231, 0.9);
 
   /* 首页 MCP 状态胶囊（online/offline） */
-  --mcp-online-bg: #edf8ef;
-  --mcp-online-border: #b8e0bf;
-  --mcp-online-text: #2f693e;
-  --mcp-offline-bg: #fdf2f0;
-  --mcp-offline-border: #f8cfc8;
-  --mcp-offline-text: #c2412d;
+  --mcp-online-bg: #f0fdf4;
+  --mcp-online-border: #bbf7d0;
+  --mcp-online-text: #15803d;
+  --mcp-offline-bg: #fef2f2;
+  --mcp-offline-border: #fecaca;
+  --mcp-offline-text: #dc2626;
 
   /* 画布网格与控制器 */
-  --canvas-grid-color: #dfd7c8;
-  --node-root-bg: #efe8dc;
-  --node-root-border: #cdc4b3;
+  --canvas-grid-color: #e4e4e7;
+  --node-root-bg: #f4f4f5;
+  --node-root-border: #d4d4d8;
 
   /* 阴影系统：扁平化，以 1px 描边为主、投影仅用于浮层 */
   --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
   --shadow-md: 0 1px 2px 0 rgba(0, 0, 0, 0.06), 0 0 0 1px rgba(0, 0, 0, 0.03);
   --shadow-lg: 0 4px 12px 0 rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(0, 0, 0, 0.03);
-  --shadow-xl: 0 16px 32px -8px rgba(0, 0, 0, 0.12), 0 3px 6px -2px rgba(0, 0, 0, 0.05), 0 0 0 1px rgba(0, 0, 0, 0.04);
+  --shadow-xl:
+    0 16px 32px -8px rgba(0, 0, 0, 0.12), 0 3px 6px -2px rgba(0, 0, 0, 0.05),
+    0 0 0 1px rgba(0, 0, 0, 0.04);
 
   /* 间距与圆角（Linear radius 阶梯：4 / 6 / 8 / 12） */
   --radius-sm: 5px;
@@ -68,31 +70,31 @@
   --transition-slow: 400ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* 简约中国风暗色主题 (水墨玄青与冷月松风 - Dark Mode) */
+/* 暗色主题（中性深灰 - Dark Mode） */
 :root.dark,
-[data-theme="dark"] {
-  --bg-app: #121316;              /* 深黑石板画布 */
-  --bg-surface: #1c1e23;          /* 深色活页纸底板 */
-  --bg-surface-elevated: #24272f; /* 卡片与弹窗浮层 */
-  --bg-subtle: rgba(243, 239, 230, 0.05);   /* hover 亮度阶梯 */
-  --bg-subtle-hover: rgba(243, 239, 230, 0.09);
+[data-theme='dark'] {
+  --bg-app: #0f1013; /* 中性深灰应用底 */
+  --bg-surface: #18191e; /* 深色面板表面 */
+  --bg-surface-elevated: #1f2127; /* 卡片与弹窗浮层 */
+  --bg-subtle: rgba(244, 244, 245, 0.05); /* hover 亮度阶梯 */
+  --bg-subtle-hover: rgba(244, 244, 245, 0.09);
 
-  --border-default: rgba(243, 239, 230, 0.12);  /* 墨水/粉笔描边 */
-  --border-strong: rgba(243, 239, 230, 0.22);
-  --border-focus: #f3efe6;
+  --border-default: rgba(244, 244, 245, 0.12); /* 墨水/粉笔描边 */
+  --border-strong: rgba(244, 244, 245, 0.22);
+  --border-focus: #60a5fa;
 
-  --text-primary: #f3efe6;        /* 暖白字迹，防刺眼 */
-  --text-secondary: #dcd6cb;
-  --text-muted: #a39e93;
-  --text-on-primary: #18181b;     /* 暗色下主操作为白底黑字 */
+  --text-primary: #f4f4f5; /* 近白主文字，防刺眼 */
+  --text-secondary: #d4d4d8;
+  --text-muted: #a1a1aa;
+  --text-on-primary: #18181b; /* 暗色下主操作为白底黑字 */
 
   /* 暗色下的高级黑表达：主强调反转为近白（白底黑字主按钮），亮度递增阶梯 */
-  --primary-50: rgba(243, 239, 230, 0.1);
-  --primary-100: rgba(243, 239, 230, 0.18);
-  --primary-200: rgba(243, 239, 230, 0.3);
-  --primary-400: #dcd6cb;         /* hover 描边 */
-  --primary-500: #f3efe6;         /* 主操作填充（近白） */
-  --primary-600: #ffffff;         /* hover / 高亮文字 */
+  --primary-50: rgba(244, 244, 245, 0.1);
+  --primary-100: rgba(244, 244, 245, 0.18);
+  --primary-200: rgba(244, 244, 245, 0.3);
+  --primary-400: #d4d4d8; /* hover 描边 */
+  --primary-500: #f4f4f5; /* 主操作填充（近白） */
+  --primary-600: #ffffff; /* hover / 高亮文字 */
   --primary-700: #ffffff;
 
   --success-bg: rgba(39, 166, 68, 0.15);
@@ -102,8 +104,8 @@
   --danger-bg: rgba(229, 72, 77, 0.12);
   --danger-text: #ff6369;
 
-  --manager-card-bg: #202329;
-  --manager-card-border: rgba(243, 239, 230, 0.14);
+  --manager-card-bg: #1c1e24;
+  --manager-card-border: rgba(244, 244, 245, 0.14);
 
   /* 暗色下的 MCP 状态胶囊 */
   --mcp-online-bg: rgba(16, 185, 129, 0.12);
@@ -113,40 +115,42 @@
   --mcp-offline-border: rgba(239, 68, 68, 0.35);
   --mcp-offline-text: #f87171;
 
-  --canvas-grid-color: rgba(243, 239, 230, 0.08);
-  --node-root-bg: #262930;
-  --node-root-border: rgba(243, 239, 230, 0.4);
+  --canvas-grid-color: rgba(244, 244, 245, 0.08);
+  --node-root-bg: #23252b;
+  --node-root-border: rgba(244, 244, 245, 0.4);
 
   /* 暗面阴影：投影用 1px 半透明白环做层次 */
   --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
-  --shadow-md: 0 2px 6px 0 rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(243, 239, 230, 0.08);
-  --shadow-lg: 0 4px 12px 0 rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(243, 239, 230, 0.1);
-  --shadow-xl: 0 16px 32px -8px rgba(0, 0, 0, 0.6), 0 3px 6px -2px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(243, 239, 230, 0.12);
+  --shadow-md: 0 2px 6px 0 rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(244, 244, 245, 0.08);
+  --shadow-lg: 0 4px 12px 0 rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(244, 244, 245, 0.1);
+  --shadow-xl:
+    0 16px 32px -8px rgba(0, 0, 0, 0.6), 0 3px 6px -2px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(244, 244, 245, 0.12);
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not(.light) {
-    --bg-app: #121316;              /* 深黑石板画布 */
-    --bg-surface: #1c1e23;          /* 深色活页纸底板 */
-    --bg-surface-elevated: #24272f; /* 卡片与弹窗浮层 */
-    --bg-subtle: rgba(243, 239, 230, 0.05);   /* hover 亮度阶梯 */
-    --bg-subtle-hover: rgba(243, 239, 230, 0.09);
+    --bg-app: #0f1013; /* 中性深灰应用底 */
+    --bg-surface: #18191e; /* 深色面板表面 */
+    --bg-surface-elevated: #1f2127; /* 卡片与弹窗浮层 */
+    --bg-subtle: rgba(244, 244, 245, 0.05); /* hover 亮度阶梯 */
+    --bg-subtle-hover: rgba(244, 244, 245, 0.09);
 
-    --border-default: rgba(243, 239, 230, 0.12);  /* 描边 */
-    --border-strong: rgba(243, 239, 230, 0.22);
-    --border-focus: #f3efe6;
+    --border-default: rgba(244, 244, 245, 0.12); /* 描边 */
+    --border-strong: rgba(244, 244, 245, 0.22);
+    --border-focus: #60a5fa;
 
-    --text-primary: #f3efe6;        /* 暖白，防刺眼 */
-    --text-secondary: #dcd6cb;
-    --text-muted: #a39e93;
-    --text-on-primary: #18181b;     /* 暗色下主操作为白底黑字 */
+    --text-primary: #f4f4f5; /* 近白，防刺眼 */
+    --text-secondary: #d4d4d8;
+    --text-muted: #a1a1aa;
+    --text-on-primary: #18181b; /* 暗色下主操作为白底黑字 */
 
-    --primary-50: rgba(243, 239, 230, 0.1);
-    --primary-100: rgba(243, 239, 230, 0.18);
-    --primary-200: rgba(243, 239, 230, 0.3);
-    --primary-400: #dcd6cb;         /* hover 描边 */
-    --primary-500: #f3efe6;         /* 主操作填充（近白） */
-    --primary-600: #ffffff;         /* hover / 高亮文字 */
+    --primary-50: rgba(244, 244, 245, 0.1);
+    --primary-100: rgba(244, 244, 245, 0.18);
+    --primary-200: rgba(244, 244, 245, 0.3);
+    --primary-400: #d4d4d8; /* hover 描边 */
+    --primary-500: #f4f4f5; /* 主操作填充（近白） */
+    --primary-600: #ffffff; /* hover / 高亮文字 */
     --primary-700: #ffffff;
 
     --success-bg: rgba(39, 166, 68, 0.15);
@@ -156,8 +160,8 @@
     --danger-bg: rgba(229, 72, 77, 0.12);
     --danger-text: #ff6369;
 
-    --manager-card-bg: #202329;
-    --manager-card-border: rgba(243, 239, 230, 0.14);
+    --manager-card-bg: #1c1e24;
+    --manager-card-border: rgba(244, 244, 245, 0.14);
 
     --mcp-online-bg: rgba(16, 185, 129, 0.12);
     --mcp-online-border: rgba(16, 185, 129, 0.35);
@@ -166,14 +170,16 @@
     --mcp-offline-border: rgba(239, 68, 68, 0.35);
     --mcp-offline-text: #f87171;
 
-    --canvas-grid-color: rgba(243, 239, 230, 0.08);
-    --node-root-bg: #262930;
-    --node-root-border: rgba(243, 239, 230, 0.4);
+    --canvas-grid-color: rgba(244, 244, 245, 0.08);
+    --node-root-bg: #23252b;
+    --node-root-border: rgba(244, 244, 245, 0.4);
 
     --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
-    --shadow-md: 0 2px 6px 0 rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(243, 239, 230, 0.08);
-    --shadow-lg: 0 4px 12px 0 rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(243, 239, 230, 0.1);
-    --shadow-xl: 0 16px 32px -8px rgba(0, 0, 0, 0.6), 0 3px 6px -2px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(243, 239, 230, 0.12);
+    --shadow-md: 0 2px 6px 0 rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(244, 244, 245, 0.08);
+    --shadow-lg: 0 4px 12px 0 rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(244, 244, 245, 0.1);
+    --shadow-xl:
+      0 16px 32px -8px rgba(0, 0, 0, 0.6), 0 3px 6px -2px rgba(0, 0, 0, 0.4),
+      0 0 0 1px rgba(244, 244, 245, 0.12);
   }
 }
 
@@ -211,7 +217,6 @@
     box-shadow: 0 0 0 0 rgba(24, 24, 27, 0);
   }
 }
-
 
 /* ==================== 动效：Drawer 滑入 & 无障碍降级 ==================== */
 @keyframes inkSlideInRight {

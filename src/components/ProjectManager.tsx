@@ -99,7 +99,6 @@ export const ProjectManager: React.FC<ProjectManagerProps> = ({
   onOpenUpdateModal,
   onOpenMCPModal
 }) => {
-
   // 全局亮暗主题切换
   const { resolvedTheme, toggleTheme } = useTheme();
 
@@ -128,12 +127,10 @@ export const ProjectManager: React.FC<ProjectManagerProps> = ({
     };
   }, [recentProjects]);
 
-
   const lastProject = recentProjects[0];
 
   return (
     <div className="project-manager-container">
-
       <div className="manager-shell">
         {/* 顶栏 */}
         <header className="manager-topbar">
@@ -153,7 +150,8 @@ export const ProjectManager: React.FC<ProjectManagerProps> = ({
             >
               <Zap size={14} />
               <span>
-                MCP AI 接入: <strong>{mcpStatus.isRunning ? `🟢 端口 ${mcpStatus.port}` : '🔴 未启动'}</strong>
+                MCP AI 接入:{' '}
+                <strong>{mcpStatus.isRunning ? `🟢 端口 ${mcpStatus.port}` : '🔴 未启动'}</strong>
               </span>
             </button>
 
@@ -176,10 +174,7 @@ export const ProjectManager: React.FC<ProjectManagerProps> = ({
 
         {/* 继续上次编辑直达卡：留存用户的高频路径 */}
         {lastProject && (
-          <div
-            className="resume-card"
-            onClick={() => onOpenProject(lastProject)}
-          >
+          <div className="resume-card" onClick={() => onOpenProject(lastProject)}>
             <div className="resume-main">
               <div className="resume-icon">
                 <PenLine size={15} />
@@ -248,13 +243,7 @@ export const ProjectManager: React.FC<ProjectManagerProps> = ({
                 const snap = snapshots[p.id];
                 const totalNodes = snap && snap.total >= 0 ? snap.total : p.nodeCount;
                 return (
-                  <Card
-                    key={p.id}
-                    stock="card"
-                    tilt={false}
-                    className="project-item-card"
-                    onClick={() => onOpenProject(p)}
-                  >
+                  <Card key={p.id} className="project-item-card" onClick={() => onOpenProject(p)}>
                     <div className="project-item-header">
                       <Folder className="folder-icon" size={20} />
                       <span className="project-item-name">{p.name}</span>

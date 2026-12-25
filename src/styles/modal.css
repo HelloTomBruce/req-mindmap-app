@@ -147,14 +147,14 @@
 }
 
 .preset-card:hover {
-  border-color: var(--primary-400);
-  background-color: var(--primary-50);
+  border-color: var(--ll-ink-you);
+  background-color: color-mix(in srgb, var(--ll-ink-you) 4%, transparent);
 }
 
 .preset-card.active {
-  border-color: var(--primary-600);
-  background-color: var(--primary-50);
-  box-shadow: 0 0 0 1.5px var(--primary-500);
+  border-color: var(--ll-ink-you);
+  background-color: color-mix(in srgb, var(--ll-ink-you) 6%, transparent);
+  box-shadow: 0 0 0 1.5px var(--ll-ink-you);
 }
 
 .preset-card-header {
@@ -598,64 +598,64 @@ select.form-input {
 }
 
 /* ==================== Looseleaf Paper Dialog 统一纸张手绘质感适配 ==================== */
-[data-slot="dialog-content"] {
+[data-slot='dialog-content'] {
   background-color: var(--ll-paper, #f8f5ee);
   color: var(--ll-ink, #2a2420);
 }
 
-[data-slot="dialog-content"] .form-input {
+[data-slot='dialog-content'] .form-input {
   background-color: var(--ll-paper-card-bg, #ffffff);
   color: var(--ll-ink, #2a2420);
   border-color: rgba(var(--ll-ink-rgb, 42, 36, 32), 0.2);
 }
 
-[data-slot="dialog-content"] .form-input:focus {
-  border-color: var(--ll-ink, #2a2420);
-  box-shadow: 0 0 0 1.5px rgba(var(--ll-ink-rgb, 42, 36, 32), 0.15);
+[data-slot='dialog-content'] .form-input:focus {
+  border-color: var(--ll-ink-you);
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--ll-ink-you) 25%, transparent);
 }
 
-[data-slot="dialog-content"] .preset-card {
+[data-slot='dialog-content'] .preset-card {
   background-color: var(--ll-slip, #fbf8f1);
   border-color: rgba(var(--ll-ink-rgb, 42, 36, 32), 0.15);
   color: var(--ll-ink, #2a2420);
 }
 
-[data-slot="dialog-content"] .preset-card:hover {
+[data-slot='dialog-content'] .preset-card:hover {
   background-color: var(--ll-paper-contrast, #f3f0e6);
   border-color: rgba(var(--ll-ink-rgb, 42, 36, 32), 0.4);
 }
 
-[data-slot="dialog-content"] .preset-card.active {
+[data-slot='dialog-content'] .preset-card.active {
   background-color: var(--ll-card, #f0ebe0);
   border-color: var(--ll-ink, #2a2420);
   box-shadow: 0 0 0 1.5px var(--ll-ink, #2a2420);
 }
 
-[data-slot="dialog-content"] .preset-card-title {
+[data-slot='dialog-content'] .preset-card-title {
   color: var(--ll-ink, #2a2420);
 }
 
-[data-slot="dialog-content"] .preset-card-desc {
+[data-slot='dialog-content'] .preset-card-desc {
   color: rgba(var(--ll-ink-rgb, 42, 36, 32), 0.68);
 }
 
-[data-slot="dialog-content"] .preset-card-icon-wrapper {
+[data-slot='dialog-content'] .preset-card-icon-wrapper {
   background-color: var(--ll-paper-card-bg, #ffffff);
   border-color: rgba(var(--ll-ink-rgb, 42, 36, 32), 0.15);
   color: var(--ll-ink, #2a2420);
 }
 
-[data-slot="dialog-content"] label {
+[data-slot='dialog-content'] label {
   color: rgba(var(--ll-ink-rgb, 42, 36, 32), 0.8);
 }
 
-[data-slot="dialog-content"] .delete-warning-text {
+[data-slot='dialog-content'] .delete-warning-text {
   color: var(--ll-ink, #2a2420);
   font-size: 14px;
   line-height: 1.6;
 }
 
-[data-slot="dialog-content"] .path-display-box {
+[data-slot='dialog-content'] .path-display-box {
   background-color: var(--ll-slip, #fbf8f1);
   border: 1px dashed rgba(var(--ll-ink-rgb, 42, 36, 32), 0.25);
   padding: 10px 14px;
@@ -665,9 +665,7 @@ select.form-input {
   font-size: 12px;
 }
 
-[data-slot="dialog-content"] .delete-question {
+[data-slot='dialog-content'] .delete-question {
   color: rgba(var(--ll-ink-rgb, 42, 36, 32), 0.7);
   font-size: 13px;
 }
-
-
